@@ -1,105 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
    <head>
-      <!-- basic -->
       <meta charset="utf-8">
       <meta http-equiv="X-UA-Compatible" content="IE=edge">
-      <!-- mobile metas -->
       <meta name="viewport" content="width=device-width, initial-scale=1">
-      <meta name="viewport" content="initial-scale=1, maximum-scale=1">
-      <!-- site metas -->
-      <title>brandon</title>
-      <meta name="keywords" content="">
-      <meta name="description" content="">
-      <meta name="author" content="">
-      <!-- bootstrap css -->
+      <title>About Us | Brandon Skateboarding Academy</title>
+      <meta name="keywords" content="about brandon skateboarding, skate coaches, indoor skatepark, skate academy">
+      <meta name="description" content="Learn about Brandon Skateboarding Academy, our certified instructors, safety-first approach, and community-driven skatepark.">
+      <meta name="author" content="Alok Pandit">
+      <!-- Favicon -->
+      <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+      <!-- Bootstrap CSS -->
       <link rel="stylesheet" href="css/bootstrap.min.css">
-      <!-- style css -->
+      <!-- Style CSS -->
       <link rel="stylesheet" href="css/style.css">
-      <!-- Responsive-->
+      <!-- Responsive CSS -->
       <link rel="stylesheet" href="css/responsive.css">
-      <!-- fevicon -->
-      <link rel="icon" href="images/fevicon.png" type="image/gif" />
       <!-- Scrollbar Custom CSS -->
       <link rel="stylesheet" href="css/jquery.mCustomScrollbar.min.css">
-      <!-- Tweaks for older IEs-->
-      <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css" media="screen">
-      <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
-      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script><![endif]-->
+      <!-- Font Awesome 6 -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
    </head>
-   <!-- body -->
    <body class="main-layout head_posstinhi">
-      <!-- loader  -->
-      <div class="loader_bg">
-         <div class="loader"><img src="images/loading.gif" alt="#" /></div>
+      <!-- Loader -->
+      <div class="loader_bg" aria-hidden="true">
+         <div class="loader"><img src="images/loading.gif" alt="Loading Brandon Skateboarding"></div>
       </div>
-      <!-- end loader -->
-      <div id="mySidepanel" class="sidepanel">
-         <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
-         <a href="index.html">Home</a>
-         <a class="active" href="about.html">About</a>
-         <a href="classes.html">Classes</a>
-         <a href="testimonials.html">Testimonials</a>
-         <a href="contact.html">Contact</a>
-      </div>
-      <!-- header -->
+
+      <!-- Side Navigation Panel -->
+      <nav id="mySidepanel" class="sidepanel" aria-label="Main navigation" aria-hidden="true">
+         <a href="javascript:void(0)" class="closebtn" onclick="closeNav()" aria-label="Close navigation menu">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+         </a>
+         <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+         <a class="active" href="about.html"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> About</a>
+         <a href="classes.html"><i class="fa-solid fa-person-skating" aria-hidden="true"></i> Classes</a>
+         <a href="testimonials.html"><i class="fa-solid fa-comments" aria-hidden="true"></i> Testimonials</a>
+         <a href="contact.html"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact</a>
+      </nav>
+
+      <!-- Header -->
       <header>
-         <!-- header inner -->
          <div class="header">
             <div class="container-fluid">
-               <div class="row">
+               <div class="row align-items-center">
                   <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3 col logo_section">
                      <div class="full">
                         <div class="center-desk">
                            <div class="logo">
-                              <a href="index.html"><img src="images/logo.png" alt="#" /></a>
+                              <a href="index.html" aria-label="Brandon Skateboarding Home">
+                                 <img src="images/logo.png" alt="Brandon Skateboarding Logo">
+                              </a>
                            </div>
                         </div>
                      </div>
                   </div>
                   <div class="col-xl-9 col-lg-9 col-md-9 col-sm-9">
                      <div class="right_bottun">
-                        <a class="login" href="#">Login</a>
-                        <button class="openbtn" onclick="openNav()"><img src="images/menu_icon.png" alt="#"/> </button> 
+                        <a class="login" href="#loginModal" data-toggle="modal" data-target="#loginModal">
+                           <i class="fa-regular fa-circle-user" aria-hidden="true"></i> Login
+                        </a>
+                        <button type="button" class="openbtn" onclick="openNav()" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mySidepanel">
+                           <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                        </button>
                      </div>
                   </div>
                </div>
             </div>
          </div>
       </header>
-      <!-- end header inner -->
-      <!-- end header -->
-   <div class="red_bg">
-       <div class="container">
-          <div class="row">
-             <div class="col-md-12">
-                <div class="titlepage">
-                     <h2>About</h2>
-                </div>
-             </div>
-          </div>
-       </div>
-    </div>
-      <!-- about section -->
-      <div id="about" class="about afbecros">
+
+      <!-- Page Banner -->
+      <div class="red_bg">
          <div class="container">
-            <div class="row ">
+            <div class="row">
                <div class="col-md-12">
                   <div class="titlepage">
-                    
-                     <figure><img src="images/about_img.png" alt="#"/></figure>
-                     <p> It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it It is a long established fact that a reader will be distracted by the readable content of a page when lookingusing Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it </p>
-                     <a class="read_more" href="#">Read More</a>
+                     <h2>About Us</h2>
                   </div>
                </div>
             </div>
          </div>
       </div>
-      <!-- about section -->
-     
-      <!--  footer -->
+
+      <!-- About Section -->
+      <section id="about" class="about afbecros">
+         <div class="container">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="titlepage">
+                     <figure><img src="images/about_img.png" alt="Skater training at Brandon Skateboarding Academy"></figure>
+                     <p>Founded by passionate riders and certified instructors, Brandon Skateboarding Academy is dedicated to helping skaters of every skill level progress safely and creatively. Our 12,000-square-foot indoor and outdoor facility features beginner-friendly flatground zones, street-style ledges and rails, and a smooth concrete bowl.</p>
+                     <p class="mt-3">We believe skateboarding builds resilience, balance, and lifelong friendships. From first-time youth riders to adults returning to the board, our structured curriculum breaks down every movement step by step so you can progress at your own pace.</p>
+                     <a class="read_more" href="classes.html">Explore Classes</a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!-- Footer -->
       <footer>
          <div class="footer">
             <div class="container">
@@ -107,16 +107,29 @@
                   <div class="col-md-8 offset-md-2">
                      <div class="fid_box">
                         <ul class="location_icon">
-                           <li><a href="#"><i class="fa fa-map-marker" aria-hidden="true"></i></a><br> Location</li>
-                           <li><a href="#"><i class="fa fa-phone" aria-hidden="true"></i></a><br>+01 1234567890
+                           <li>
+                              <a href="contact.html" aria-label="Our Location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></a>
+                              <span>742 Skatepark Ave, Portland, OR</span>
                            </li>
-                           <li><a href="#"><i class="fa fa-envelope" aria-hidden="true"></i></a><br> demo@gmail.com</li>
+                           <li>
+                              <a href="tel:+15035550194" aria-label="Call Us"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
+                              <span>+1 (503) 555-0194</span>
+                           </li>
+                           <li>
+                              <a href="mailto:hello@brandonskate.com" aria-label="Email Us"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+                              <span>hello@brandonskate.com</span>
+                           </li>
                         </ul>
                      </div>
                   </div>
                   <div class="col-md-12">
                      <div class="dolor">
-                        <p>ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitationipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation</p>
+                        <p>Open daily from 9:00 AM to 9:00 PM. Drop in for open skate sessions, private lessons, gear rentals, and weekend community jams.</p>
+                     </div>
+                     <div class="social_links" aria-label="Social Media">
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                        <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
                      </div>
                   </div>
                </div>
@@ -125,31 +138,54 @@
                <div class="container">
                   <div class="row">
                      <div class="col-md-12">
-                        <p>© 2019 All Rights Reserved. Design by<a href="https://html.design/"> Free Html Templates</a></p>
+                        <p>&copy; 2026 Brandon Skateboarding Academy. All Rights Reserved. | Crafted by <a href="https://github.com/rrrsahil" target="_blank" rel="noopener noreferrer">Alok Pandit</a></p>
                      </div>
                   </div>
                </div>
             </div>
          </div>
       </footer>
-      <!-- end footer -->
-      <!-- Javascript files-->
+
+      <!-- Back to Top Button -->
+      <button type="button" id="backToTop" class="back-to-top" aria-label="Scroll back to top">
+         <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+      </button>
+
+      <!-- Member Login Modal -->
+      <div class="modal fade" id="loginModal" tabindex="-1" role="dialog" aria-labelledby="loginModalLabel" aria-hidden="true">
+         <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+               <div class="modal-header">
+                  <h5 class="modal-title" id="loginModalLabel"><i class="fa-solid fa-person-skating text-danger mr-2" aria-hidden="true"></i>Member Portal Login</h5>
+                  <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                     <span aria-hidden="true">&times;</span>
+                  </button>
+               </div>
+               <div class="modal-body">
+                  <form id="loginForm" novalidate>
+                     <div class="form-group">
+                        <label for="loginEmail">Email Address</label>
+                        <input type="email" class="form-control" id="loginEmail" name="loginEmail" placeholder="rider@brandonskate.com" required>
+                     </div>
+                     <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" class="form-control" id="loginPassword" name="loginPassword" placeholder="Enter your password" required>
+                     </div>
+                     <button type="submit" class="btn btn-danger btn-block font-weight-bold">
+                        <i class="fa-solid fa-right-to-bracket mr-1" aria-hidden="true"></i> Sign In
+                     </button>
+                     <div class="login-feedback" role="status" aria-live="polite"></div>
+                  </form>
+               </div>
+            </div>
+         </div>
+      </div>
+
+      <!-- JavaScript Files -->
       <script src="js/jquery.min.js"></script>
       <script src="js/popper.min.js"></script>
       <script src="js/bootstrap.bundle.min.js"></script>
-      <script src="js/jquery-3.0.0.min.js"></script>
-      <!-- sidebar -->
       <script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
       <script src="js/custom.js"></script>
-      <script>
-         function openNav() {
-           document.getElementById("mySidepanel").style.width = "250px";
-         }
-         
-         function closeNav() {
-           document.getElementById("mySidepanel").style.width = "0";
-         }
-      </script>
    </body>
 </html>
-

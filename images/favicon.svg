@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#111111"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#e90102" stroke-width="2.5"/>
+  <!-- Skateboard deck -->
+  <path d="M12 36 C16 40, 48 40, 52 36 L50 32 C46 35, 18 35, 14 32 Z" fill="#e90102"/>
+  <!-- Trucks & Wheels -->
+  <circle cx="22" cy="43" r="4.5" fill="#ffffff"/>
+  <circle cx="22" cy="43" r="2" fill="#e90102"/>
+  <circle cx="42" cy="43" r="4.5" fill="#ffffff"/>
+  <circle cx="42" cy="43" r="2" fill="#e90102"/>
+  <!-- Stylized B -->
+  <text x="32" y="27" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="20" fill="#ffffff">B</text>
+</svg>
